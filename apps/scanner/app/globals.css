@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background: #0b0710;
+  color: #f5f3ff;
+  -webkit-font-smoothing: antialiased;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center rounded-xl px-4 py-3 text-sm font-semibold transition;
+}
+.btn-primary {
+  @apply bg-gradient-to-br from-seloko-purple to-seloko-pink text-white;
+}
+.btn-ghost {
+  @apply border border-white/15 bg-white/5 text-white hover:bg-white/10;
+}
+.input {
+  @apply w-full rounded-xl border border-white/15 bg-white/5 px-4 py-3 outline-none focus:border-seloko-pink;
+}
+.card {
+  @apply rounded-2xl border border-white/10 bg-white/5;
+}
+
+#qr-reader video {
+  border-radius: 1rem;
+  width: 100% !important;
+}
+#qr-reader__dashboard_section_csr button {
+  @apply rounded-lg bg-white/10 px-3 py-1.5 text-sm;
+}
