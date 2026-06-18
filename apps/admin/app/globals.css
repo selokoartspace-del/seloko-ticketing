@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  background: #f6f7fb;
+  color: #14111c;
+  -webkit-font-smoothing: antialiased;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center rounded-lg px-4 py-2 text-sm font-medium transition;
+}
+.btn-primary {
+  @apply bg-seloko-purple text-white hover:bg-seloko-purple/90;
+}
+.btn-ghost {
+  @apply border border-slate-200 bg-white text-slate-700 hover:bg-slate-50;
+}
+.btn-danger {
+  @apply border border-red-200 bg-white text-red-600 hover:bg-red-50;
+}
+.input {
+  @apply w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm outline-none focus:border-seloko-purple;
+}
+.card {
+  @apply rounded-xl border border-slate-200 bg-white;
+}
+.label {
+  @apply mb-1 block text-sm font-medium text-slate-700;
+}
